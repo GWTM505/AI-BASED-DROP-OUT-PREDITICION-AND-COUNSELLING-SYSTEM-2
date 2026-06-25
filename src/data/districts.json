@@ -1,0 +1,14 @@
+[
+  { "district": "Barmer", "totalStudents": 1480, "highRiskCount": 215, "mediumRiskCount": 420, "lowRiskCount": 845, "averageAttendance": 74, "averagePerformance": 61, "dropoutRatePercentage": 14.5 },
+  { "district": "Jaisalmer", "totalStudents": 820, "highRiskCount": 140, "mediumRiskCount": 260, "lowRiskCount": 420, "averageAttendance": 71, "averagePerformance": 59, "dropoutRatePercentage": 16.2 },
+  { "district": "Udaipur", "totalStudents": 2200, "highRiskCount": 290, "mediumRiskCount": 580, "lowRiskCount": 1330, "averageAttendance": 78, "averagePerformance": 65, "dropoutRatePercentage": 11.8 },
+  { "district": "Karauli", "totalStudents": 1250, "highRiskCount": 165, "mediumRiskCount": 310, "lowRiskCount": 775, "averageAttendance": 76, "averagePerformance": 63, "dropoutRatePercentage": 12.1 },
+  { "district": "Banswara", "totalStudents": 1100, "highRiskCount": 180, "mediumRiskCount": 330, "lowRiskCount": 590, "averageAttendance": 73, "averagePerformance": 60, "dropoutRatePercentage": 13.9 },
+  { "district": "Jodhpur", "totalStudents": 3400, "highRiskCount": 195, "mediumRiskCount": 610, "lowRiskCount": 2595, "averageAttendance": 84, "averagePerformance": 72, "dropoutRatePercentage": 6.8 },
+  { "district": "Jaipur", "totalStudents": 4900, "highRiskCount": 210, "mediumRiskCount": 740, "lowRiskCount": 3950, "averageAttendance": 87, "averagePerformance": 75, "dropoutRatePercentage": 4.5 },
+  { "district": "Sirohi", "totalStudents": 950, "highRiskCount": 115, "mediumRiskCount": 240, "lowRiskCount": 595, "averageAttendance": 76, "averagePerformance": 62, "dropoutRatePercentage": 10.5 },
+  { "district": "Tonk", "totalStudents": 1400, "highRiskCount": 155, "mediumRiskCount": 380, "lowRiskCount": 865, "averageAttendance": 78, "averagePerformance": 64, "dropoutRatePercentage": 11.2 },
+  { "district": "Ajmer", "totalStudents": 2100, "highRiskCount": 140, "mediumRiskCount": 420, "lowRiskCount": 1540, "averageAttendance": 81, "averagePerformance": 68, "dropoutRatePercentage": 7.9 },
+  { "district": "Baran", "totalStudents": 1050, "highRiskCount": 125, "mediumRiskCount": 290, "lowRiskCount": 635, "averageAttendance": 75, "averagePerformance": 61, "dropoutRatePercentage": 12.4 },
+  { "district": "Kota", "totalStudents": 2800, "highRiskCount": 130, "mediumRiskCount": 510, "lowRiskCount": 2160, "averageAttendance": 83, "averagePerformance": 71, "dropoutRatePercentage": 5.1 }
+]

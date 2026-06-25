@@ -1,0 +1,6 @@
+{
+  "name": "AI Dropout Prediction & Counselling",
+  "description": "An AI-powered system identifying at-risk students and providing personalized academic intervention plans in Rajasthan, designed for policy makers and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

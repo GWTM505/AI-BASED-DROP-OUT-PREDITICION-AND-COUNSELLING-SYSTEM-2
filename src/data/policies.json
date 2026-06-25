@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rec-1",
+    "title": "Regional Bicycle Subsidy Extension",
+    "targetCategory": "High Distance & Female Students",
+    "description": "Provide fully subsidized cycles under Mukhyamantri Nishulk Cycle Yojana to all female and at-risk male students residing more than 3km from their secondary school, in high-dropout districts like Barmer, Jaisalmer, and Sirohi.",
+    "impactScore": "High",
+    "actionStatus": "Approved",
+    "budgetRequired": "₹18.5 Crores"
+  },
+  {
+    "id": "rec-2",
+    "title": "Mewari & Bhili Bilingual Bridge Materials",
+    "targetCategory": "ST / Language Barrier Students",
+    "description": "Develop supplementary instructional booklets and glossary files bridging local dialects (Mewari, Bhili, Vagdi) with Shala Darpan curriculum vocabulary to ease assimilation for tribal students in Southern Udaipur and Banswara districts.",
+    "impactScore": "High",
+    "actionStatus": "Proposed",
+    "budgetRequired": "₹2.2 Crores"
+  },
+  {
+    "id": "rec-3",
+    "title": "Sharda Hostel Capacity Expansion",
+    "targetCategory": "Socio-Economically Disadvantaged Girls",
+    "description": "Expand physical capacities of Sharda and Kasturba Gandhi Balika Vidyalaya (KGBV) residential hostels specifically in block head-quarters with dense seasonal migrant populations to prevent mid-year withdrawals.",
+    "impactScore": "High",
+    "actionStatus": "Proposed",
+    "budgetRequired": "₹45.0 Crores"
+  },
+  {
+    "id": "rec-4",
+    "title": "Flexible Panchayat Remedial Timing",
+    "targetCategory": "Agricultural Labor Exposure",
+    "description": "Authorize village panchayat schools to offer flexible evening or early morning remedial clusters during cumin/guar crop sowing and harvest peaks, matching local regional agricultural calendars.",
+    "impactScore": "Medium",
+    "actionStatus": "Implemented",
+    "budgetRequired": "₹5.8 Crores"
+  }
+]
